@@ -218,7 +218,7 @@ const displayPets = (pets) => {
   });
 };
 
-// ================= toggleLikedWrapper  =================
+// ================= wrapper show =================
 const toggleLikedWrapper = () => {
   if (likedContainer.children.length > 0) {
     likedWrapper.classList.remove("hidden");
@@ -236,14 +236,11 @@ const likePet = (img, btn) => {
 
   btn.disabled = true;
 
-  // wrapper show
-  likedWrapper.classList.remove("hidden");
-
   // image create
   const image = document.createElement("img");
   image.src = img;
   image.className =
-    "w-20 h-20 sm:w-24 sm:h-24 lg:w-28 lg:h-28 object-cover rounded-lg";
+    "w-24 h-24 object-cover rounded-lg";
 
   likedContainer.appendChild(image);
 
