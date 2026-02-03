@@ -39,7 +39,8 @@ Users can browse pets by categories, sort them by price, like their favorite pet
 ## ⚙️ ES6 Features Used
 
 - `let` & `const`  
-- Arrow functions `() => {}`  
+- Arrow functions `() => {}`
+- Spread operator [...array]  
 - Template literals `` `${}` ``   
 - `async` / `await`  
 - `try...catch` error handling  
